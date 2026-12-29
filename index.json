@@ -1,15 +1,15 @@
 {
-    "version": 1,
+    "version": 2,
     "categories": {
         "anime": {
-            "naruto": {}
+            "naruto": { "cover": "cover.jpg" }
         },
         "comics": {
-            "dc": {},
-            "marvel": {}
+            "dc": { "cover": "cover.jpg" },
+            "marvel": { "cover": "cover.jpg" }
         },
         "shows": {
-            "got": {}
+            "got": { "cover": "cover.jpg" }
         }
     }
 }
