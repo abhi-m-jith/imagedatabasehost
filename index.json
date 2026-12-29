@@ -1,8 +1,9 @@
 {
-    "version": 2,
+    "version": 3,
     "categories": {
         "anime": {
-            "naruto": { "cover": "cover.jpg" }
+            "naruto": { "cover": "cover.jpg" },
+            "pokemon":{"cover": "cover.jpg"}
         },
         "comics": {
             "dc": { "cover": "cover.jpg" },
