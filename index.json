@@ -1,10 +1,11 @@
 {
-    "version": 4,
+    "version": 5,
     "categories": {
         "anime": {
             "naruto": { "cover": "cover.jpg" },
             "pokemon":{"cover": "cover.jpg"},
-            "onePiece":{"cover":"cover.jpg"}
+            "onePiece":{"cover":"cover.jpg"},
+            "hunterxhunter":{"cover":"cover.jpg"}
         },
         "comics": {
             "dc": { "cover": "cover.jpg" },
